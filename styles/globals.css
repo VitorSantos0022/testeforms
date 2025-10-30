@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-white text-slate-800; }
+.header {
+  @apply bg-rtBlue text-white p-6;
+}
+.container { @apply max-w-4xl mx-auto p-6; }
